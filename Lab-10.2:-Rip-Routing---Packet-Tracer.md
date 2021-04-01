@@ -1,0 +1,9 @@
+# Lab Overview
+The goal of this lab was to configure a couple of routers and subnets via dynamic routing (specifically the rip protocol).
+# Useful Commands and Instructions
+In Cisco Packet Tracer, I adjusted the settings so that the port names are visible at all times instead of having to hover your cursor over the connections. When configuring the network, it is absolutely essential to ensure that all of the interface cables are assigned the proper IP address on all devices. `show ip route` is once again how you view the routing table through the command line interface.
+# Problems and Troubleshooting
+I did not have any issues that directly impacted my ability to complete the lab correctly, however I did receive an interesting error while the RIP protocol was being introduced to the network. This issue seemed to resolve itself after some time, likely a result of RIP taking some time to cross the entire network.
+# Tech Journal Questions:
+## How do you view the routes in a router's routing table?
+In the routing table, you are shown which addresses are accessible via another IP, and the interface through which this connection is made is also shown. If you need to look at these first hand beyond the routing table, you would click on each router and select each of the interface options. These will have inputs for their respective connections, and you can view a simulation of packet movement through routers by entering into simulation mode in packet tracer and filtering the protocols you wish to view. If the goal is to simply view the routing table, enter the command `show ip route` into the CLI once you've exited the config modes.
